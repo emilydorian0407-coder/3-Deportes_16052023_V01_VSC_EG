@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    margin: 0;
+    padding: 20px;
+    background-color: #2B2C34;
+}
+h1 {
+    color: #E94B3C;
+    font-size: 4em;
+}
+h2 {
+    color: #E94B3C;
+    font-size: 2.5em;
+}
+p {
+    color: #ffffff;
+    line-height: 1.6;
+    font-size: 1.2em;
+}
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
